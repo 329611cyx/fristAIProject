@@ -1,0 +1,1 @@
+print('Hello from A: 写一个博客系统')
